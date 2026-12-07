@@ -368,7 +368,7 @@ Business-to-business guest users or users from other Microsoft Entra tenants can
 
 ### Password expiration
 
-Service principal passwords for storage accounts expire every six months and need to be rotated to maintain access.
+Service principal passwords for storage accounts are rotated automatically.
 
 ### Group membership limits
 
